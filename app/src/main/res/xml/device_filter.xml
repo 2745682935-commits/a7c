@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Sony Corporation (0x054C = 1356) -->
+    <usb-device vendor-id="1356" />
+    <!-- Generic PTP / Still Image Class -->
+    <usb-device class="6" subclass="1" protocol="1" />
+</resources>
