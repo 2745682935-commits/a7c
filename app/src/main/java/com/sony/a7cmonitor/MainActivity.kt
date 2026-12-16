@@ -401,8 +401,7 @@ class MainActivity : AppCompatActivity(), SurfaceHolder.Callback {
 
     private fun showLogDialog() {
         val content = synchronized(logLines) {
-            if (logLines.isEmpty()) "暂无日志" else logLines.joinToString("
-")
+            if (logLines.isEmpty()) "暂无日志" else logLines.joinToString("/n")
         }
         AlertDialog.Builder(this)
             .setTitle("USB / PTP 连接日志")
